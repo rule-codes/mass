@@ -1,9 +1,24 @@
 # mass
 
-Use this package when a value is mass: how much matter, and how much it resists being moved. Start from `Mass`, a kind of quantity of quantity, and make an amount with `Mass.kilograms(_:)`; it is a `Mass.Value<Scalar>`, a `Tagged<Mass, Scalar>`.
+Use this package when a value is mass: how much matter, and how much it resists being moved.
 
-## Laws
+Class: atom.
 
-- An amount of mass is stored in kilograms, the coherent SI unit, and is laid out exactly as its scalar.
-- Its dimension is mass: 1 (exponents of the base dimensions).
-- Amounts of mass add, scale and compare as quantity gives every kind; they never mix with another kind, even one of the same dimension.
+## Products
+
+- `Mass` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### Mass
+
+- `Mass` (enum)
+- `Mass.Value` (typealias)
