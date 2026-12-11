@@ -27,7 +27,8 @@ let package = Package(
         .testTarget(
             name: "Mass Tests",
             dependencies: [
-                .target(name: "Mass")
+                .target(name: "Mass"),
+                .product(name: "Quantity Test Support", package: "quantity"),
             ]
         ),
     ],
