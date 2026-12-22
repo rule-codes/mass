@@ -4,6 +4,13 @@ Use this package when a value is mass: how much matter, and how much it resists 
 
 Class: atom.
 
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/mass", branch: "main")`
+- `.product(name: "Mass", package: "mass")`
+
 ## Products
 
 - `Mass` (library)
