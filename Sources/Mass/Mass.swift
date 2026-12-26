@@ -1,4 +1,4 @@
-@frozen public enum Mass {}
+public enum Mass {}
 
 extension Mass: Quantity.Kind {
     public static var dimension: Quantity.Dimension { Quantity.Dimension(mass: 1) }
